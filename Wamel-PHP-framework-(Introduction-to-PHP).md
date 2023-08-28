@@ -8,6 +8,7 @@
 - [Embarking on the wamel Tutorial Journey](#start_journey)
     - [Hello, World!](#hello_world)
     - [Variables](#variables)
+    - [Conditional Statements and Boolean Logic](#condition_boolean)
 <a name="introduction"></a>
 ## Introduction
 Welcome to wamel, a minimalist PHP framework designed with education in mind. The framework is tailored for those who are eager to learn about the fundamentals of web development and gain hands-on experience in building web applications.
@@ -100,3 +101,49 @@ Variables come into play when situations involve uncertainty over their contents
 #### Another way of printing variables
 Instead of using the concatenation symbole, we can use the double quotes to encapsulate the string like this `echo "Hello $name";`, however, this functionality is applicable solely within double-quoted strings and not within single-quoted strings.
 
+<a name="condition_boolean"></a>
+### Conditional Statements and Boolean Logic
+
+#### Conditional Statements
+Conditional statements enable you to execute specific blocks of code based on whether a certain condition is true or false. The most common conditional statements in PHP are `if`, `else if`, and `else`.
+
+Example: Using `if` and `else`
+
+```php
+$age = 18;
+
+if ($age >= 18) {
+    echo "You are eligible to vote!";
+} else {
+    echo "You are not eligible to vote yet.";
+}
+```
+#### Boolean logic
+Boolean logic involves evaluating conditions that result in either true or false values. In PHP, you can use comparison operators such as ==, !=, <, >, <=, and >= to perform boolean evaluations.
+```php
+$x = 5;
+$y = 10;
+
+$greater = $x > $y;   // Evaluates to false
+$equal = $x == $y;    // Evaluates to false
+
+if ($greater) {
+    echo "x is greater than y.";
+} elseif ($equal) {
+    echo "x is equal to y.";
+} else {
+    echo "x is less than y.";
+}
+```
+##### Logical operators
+logical operators such as && (AND), || (OR), and ! (NOT) allow you to combine multiple conditions and create more complex boolean expressions.
+```php
+$age = 25;
+$isStudent = true;
+
+if ($age > 18 && !$isStudent) {
+    echo "You are an adult.";
+} elseif ($age <= 18 || $isStudent) {
+    echo "You are either a student or under 18.";
+}
+```
