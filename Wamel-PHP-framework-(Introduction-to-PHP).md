@@ -10,6 +10,7 @@
     - [Variables](#variables)
     - [Conditional Statements and Boolean Logic](#condition_boolean)
     - [Arrays](#arrays)
+    - [Associative arrays](#associative_arrays)
 <a name="introduction"></a>
 ## Introduction
 Welcome to wamel, a minimalist PHP framework designed with education in mind. The framework is tailored for those who are eager to learn about the fundamentals of web development and gain hands-on experience in building web applications.
@@ -173,4 +174,41 @@ $fruits[] = "kiwi";
 To modify an existing element, assign a new value to its index:
 ```php
 $fruits[1] = "pear";
+```
+
+<a name="associative_arrays"></a>
+### Associative arrays
+In this section, we'll explore associative arrays in PHP. Associative arrays are a powerful data structure that allows you to associate values with specific keys, providing a way to organize and access data in a more meaningful manner.<br />
+
+While indexed arrays use numerical indices to access elements, associative arrays employ string keys to associate values with unique identifiers. This provides the flexibility to create collections where each element has a name or label.
+#### Creating an Associative Array
+Creating an associative array involves pairing keys with corresponding values. Here's an example:
+```php
+$student = [
+    "name" => "Salim",
+    "age" => 21,
+    "major" => "Computer Science"
+];
+```
+#### Accessing Elements in Associative Arrays
+To access values in an associative array, we use the keys instead of numerical indexes:
+```php
+echo $student["name"];   // Outputs: Salim
+echo $student["age"];    // Outputs: 21
+```
+
+#### Adding and Modifying Elements
+We can add new elements to an associative array by assigning a value to a new key:
+```php
+$student["university"] = "USTHB University";
+```
+Modifying existing elements is similarly straightforward:
+```php
+$student["age"] = 23;
+```
+#### Array Functions for Associative Arrays
+PHP offers various array functions tailored for associative arrays. For instance:
+```php
+$keys = array_keys($student);        // Retrieves all keys in the array
+$values = array_values($student);    // Retrieves all values in the array
 ```
