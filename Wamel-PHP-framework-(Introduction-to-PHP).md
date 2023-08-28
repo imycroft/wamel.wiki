@@ -81,8 +81,12 @@ echo 'Hello' . $name;
 ```
 As you have already noticed, we have to put any PHP code between the two tags `<?php & ?>` and must end every command with a semicolumn `;` <br />
 
-Let's understand what we wrote: <br />
+> Let's understand what we wrote: <br />
 ```php
 $name = 'wamel';
 ```
-This PHP code put the string _wamel_ inside the variable `$name`, a string in PHP is a set of characters between single or double quotes. for example: "Hello" is a string, as well as 'World'. <br />
+This PHP code put the string _wamel_ inside the variable `$name`, a string in PHP is a set of characters between single or double quotes. for example: "Hello" is a string, as well as 'World'.
+```php
+echo 'Hello' . $name;
+```
+We have already seen this code, the difference here is that we use the variable $name to print wamel, instead of having it hardcode as a string, to combine the string 'Hello' with the variable `$name` we use what call a concatenation symbole, in PHP its a period `.`, In other languages its generally a `+` symbole.
