@@ -89,4 +89,8 @@ This PHP code put the string _wamel_ inside the variable `$name`, a string in PH
 ```php
 echo 'Hello' . $name;
 ```
-We have already seen this code, the difference here is that we use the variable $name to print wamel, instead of having it hardcode as a string, to combine the string 'Hello' with the variable `$name` we use what call a concatenation symbole, in PHP its a period `.`, In other languages its generally a `+` symbole.
+We have already seen this code, the difference here is that we use the variable `$name` to print wamel, instead of having it hardcoded as a string. To combine the string 'Hello' with the variable `$name` we use what call a _concatenation symbole_, in PHP its a period `.`, In other languages its generally a `+` symbole. <br />
+Now, the one million dollars question! Why using a variable when I can directly print wamel! <br />
+Good question! <br />
+In the example above, using the variable $name to print the wamel string was pointeless, and you were right! But here it's just for education purposes, In real scenario, we don't use variable to just hardcode a string inside. <br />
+Variables are used when we don't have control over what is inside, for example: user inputs, what is returned from a database. Or when we want to manipulate what is inside before printing it to the user, as an example, changing the wamel string to all capital string WAMEL before printing it to the user!.
