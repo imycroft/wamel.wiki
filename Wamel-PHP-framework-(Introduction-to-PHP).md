@@ -9,6 +9,7 @@
     - [Hello, World!](#hello_world)
     - [Variables](#variables)
     - [Conditional Statements and Boolean Logic](#condition_boolean)
+    - [Arrays](#arrays)
 <a name="introduction"></a>
 ## Introduction
 Welcome to wamel, a minimalist PHP framework designed with education in mind. The framework is tailored for those who are eager to learn about the fundamentals of web development and gain hands-on experience in building web applications.
@@ -146,4 +147,30 @@ if ($age > 18 && !$isStudent) {
 } elseif ($age <= 18 || $isStudent) {
     echo "You are either a student or under 18.";
 }
+```
+<a name="arrays"></a>
+### Arrays
+In this section, we'll delve into the concept of arrays in PHP. Arrays are versatile data structures that allow you to store multiple values under a single variable name. They are immensely useful for organizing and manipulating data in your code.
+
+#### Creating an array
+Here's how we can create an array:
+```php
+$fruits = ["apple", "banana", "orange", "grape"];
+```
+
+#### Accessing the array
+Array elements are accessed using their indexes, which start from 0. For example:
+```php
+echo $fruits[0];   // Outputs: apple
+echo $fruits[2];   // Outputs: orange
+```
+
+#### Adding and Modifying Array Elements
+We can add elements to an array by assigning a value to the name of the array followed by []:
+```php
+$fruits[] = "kiwi";
+```
+To modify an existing element, assign a new value to its index:
+```php
+$fruits[1] = "pear";
 ```
