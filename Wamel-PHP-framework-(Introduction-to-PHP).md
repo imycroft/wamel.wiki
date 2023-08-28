@@ -1,4 +1,4 @@
-# Wamel PHP framework (Skip this page if you are familiar with PHP)
+# Wamel PHP framework <br />(Skip this page if you are familiar with PHP)
 
 - [Introduction](#introduction)
 - [Tools for the journey](#tools)
@@ -67,4 +67,5 @@ Let's understand what we wrote: <br />
 
 > **echo**: is a statement that allows you to display text or variables on the browser. <br />
 > **'hello, world'**: This is a text string enclosed in single quotes. It's the content that you want to display on the webpage. 
+
 
