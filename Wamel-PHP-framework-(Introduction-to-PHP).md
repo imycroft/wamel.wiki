@@ -1,4 +1,4 @@
-# Wamel PHP framework
+# Wamel PHP framework (Skip this page if you are familiar with PHP)
 
 - [Introduction](#introduction)
 - [Tools for the journey](#tools)
@@ -61,4 +61,5 @@ To run the PHP web server, all we need to do is type:
 ```shell
 php -S localhost:8000
 ```
-This will run a web server on the port 8000. Visit this link using your favorite web browser.
+This will run a web server on the port 8000. Visit this link using your favorite web browser. <br />
+And voila! this is your first _Hello, World_ using PHP. 
