@@ -11,6 +11,8 @@
     - [Conditional Statements and Boolean Logic](#condition_boolean)
     - [Arrays](#arrays)
     - [Associative arrays](#associative_arrays)
+    - [Loops](#loops)
+
 <a name="introduction"></a>
 ## Introduction
 Welcome to wamel, a minimalist PHP framework designed with education in mind. The framework is tailored for those who are eager to learn about the fundamentals of web development and gain hands-on experience in building web applications.
@@ -211,4 +213,33 @@ PHP offers various array functions tailored for associative arrays. For instance
 ```php
 $keys = array_keys($student);        // Retrieves all keys in the array
 $values = array_values($student);    // Retrieves all values in the array
+```
+<a name="loops"></a>
+### Loops
+In this section, we'll delve into the world of loops in PHP. Loops are essential tools for executing a set of instructions repeatedly, allowing you to automate tasks and work with arrays or lists of data.
+#### The `for` Loop
+The `for` loop is used when you know how many times you want to execute a block of code. It consists of three parts: initialization, condition, and increment.
+```php
+for ($i = 1; $i <= 5; $i++) {
+    echo "Iteration: $i <br>";
+}
+```
+#### The while Loop
+The `while` loop continues to execute a block of code as long as a specified condition remains true.
+```php
+$num = 1;
+while ($num <= 3) {
+    echo "Number: $num <br>";
+    $num++;
+}
+```
+#### Looping Through Arrays
+Loops are often used to iterate through arrays, accessing each element one by one.
+Example: Looping Through an Array
+```php
+$colors = ["red", "green", "blue"];
+
+foreach ($colors as $color) {
+    echo "Color: $color <br>";
+}
 ```
