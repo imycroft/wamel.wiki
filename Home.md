@@ -42,7 +42,6 @@ Type `cd wamel` to enter the directory.
 ```shell
 cd wamel
 ```
-to enter the directory.
 Now, type `code` to open **vscode** and start coding!
 ```shell
 code
