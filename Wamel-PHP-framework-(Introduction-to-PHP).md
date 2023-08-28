@@ -92,8 +92,11 @@ echo 'Hello' . $name;
 We have already seen this code, the difference here is that we use the variable `$name` to print wamel, instead of having it hardcoded as a string. To combine the string 'Hello' with the variable `$name` we use what call a _concatenation symbole_, in PHP its a period `.`, In other languages its generally a `+` symbole. <br />
 Now, the one million dollars question! Why using a variable when I can directly print wamel! <br />
 Good question! <br />
+
 In the example provided earlier, where the variable `$name` was utilized to display the "wamel" string, it may have seemed unnecessary—your observation was entirely accurate. However, in this context, it's essential to acknowledge that the exercise was carried out for educational purposes. In practical scenarios, the utilization of a variable to directly insert a static string is indeed not common practice. <br />
 
 Variables come into play when situations involve uncertainty over their contents—such as user inputs or data retrieved from a database. Similarly, variables are employed when we intend to manipulate the content before presenting it to the user. For instance, transforming the "wamel" string to an all-uppercase "WAMEL" prior to display.
 
+#### Another way of printing variables
+Instead of using the concatenation symbole, we can use the double quotes to encapsulate the string like this `echo "Hello $name";`, however, this functionality is applicable solely within double-quoted strings and not within single-quoted strings.
 
