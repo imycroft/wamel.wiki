@@ -1,7 +1,45 @@
-># Welcome to the Wamel php framework tutorial
+# Wamel PHP framework
 
-> In this tutorial, I will show you how PHP frameworks are created, and we will try to write our own light PHP framework! So let's start!
+- [Introduction](#introduction)
+- [Tools for the journey](#tools)
+    - [A good editor (VSCode)](#vscode)
+    - [A nice terminal(Git bash)](#gitbash)
+    - [Install PHP](#install_php)
+- [Embarking on the wamel Tutorial Journey](#start_journey)
+<a name="introduction"></a>
+## Introduction
+Welcome to wamel, a minimalist PHP framework designed with education in mind. The framework is tailored for those who are eager to learn about the fundamentals of web development and gain hands-on experience in building web applications.
+<a name="tools"></a>
+## Tools for the journey
+<a name="vscode"></a>
+### A good editor (VSCode)
+In this tutorial I am going to use [VSCode](https://code.visualstudio.com/download), of course you can use any text editor that suits you the best.
+Some alternatives are [PhpStorm](https://www.jetbrains.com/phpstorm/download/#section=windows) & [Sublime Text](https://www.sublimetext.com/3)
+<a name="gitbash"></a>
+### A nice terminal (Git bash)
+Regardless of what OS you are using, you will always need a terminal!
+In this tutorial I will use the [Git](https://git-scm.com/downloads) terminal. If you are using Linux, it comes with an integrated terminal, so you dont need to install anything.
+<a name="install_php"></a>
+### Install PHP
+The easiest way to install php is by downloading [laragon](https://laragon.org/download/index.html). [wamp](https://www.wampserver.com/en/download-wampserver-64bits/), [mamp](https://www.mamp.info/en/downloads/) & [xampp](https://www.apachefriends.org/download.html) are good alternatives.
+You can always download PHP from its official [website](https://www.php.net/downloads.php).
+After installing PHP, run this code in your terminal, just to make sure everything is working:
 
-[1. Creating the GitHub repository](https://github.com/imycroft/wamel/wiki/Creating-the-GitHub-Repo)
-
+```shell
+php -v
+```
+If all is working as expected, you should receive a response displaying the current PHP version installed on your system. As of the moment this tutorial is being composed, the PHP version is 8.2.0.
+<a name="start_journey"></a>
+### Embarking on the wamel Tutorial Journey
+Let's start our adventure by executing our first command!
+If you are on windows, and have installed git bash, right click on the directory where you want to put the codes, and chose _git bash here_, this will open the git terminal, then type
+```shell
+mkdir wamel
+```
+This will create a directory by the name of wamel! Yes, you got it right! All of our code will reside within this designated directory. Naturally, feel free to assign any name you prefer.
+Type:
+```shell
+cd wamel
+```
+To enter the directory.
 
