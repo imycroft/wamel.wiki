@@ -6,6 +6,7 @@
     - [A nice terminal(Git bash)](#gitbash)
     - [Install PHP](#install_php)
 - [Embarking on the wamel Tutorial Journey](#start_journey)
+    - [Hello, World!](#hello_world)
 <a name="introduction"></a>
 ## Introduction
 Welcome to wamel, a minimalist PHP framework designed with education in mind. The framework is tailored for those who are eager to learn about the fundamentals of web development and gain hands-on experience in building web applications.
@@ -37,9 +38,14 @@ If you are on windows, and have installed git bash, right click on the directory
 mkdir wamel
 ```
 This will create a directory by the name of wamel! Yes, you got it right! All of our code will reside within this designated directory. Naturally, feel free to assign any name you prefer.
-Type:
+Type `cd wamel` to enter the directory.
 ```shell
 cd wamel
 ```
-To enter the directory.
-
+to enter the directory.
+Now, type `code` to open **vscode** and start coding!
+```shell
+code
+```
+<a name="hello_world"></a>
+### Hello, World!
