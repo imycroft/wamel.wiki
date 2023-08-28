@@ -7,6 +7,7 @@
     - [Install PHP](#install_php)
 - [Embarking on the wamel Tutorial Journey](#start_journey)
     - [Hello, World!](#hello_world)
+    - [Variables](#variables)
 <a name="introduction"></a>
 ## Introduction
 Welcome to wamel, a minimalist PHP framework designed with education in mind. The framework is tailored for those who are eager to learn about the fundamentals of web development and gain hands-on experience in building web applications.
@@ -68,4 +69,20 @@ Let's understand what we wrote: <br />
 > **echo**: is a statement that allows you to display text or variables on the browser. <br />
 > **'hello, world'**: This is a text string enclosed in single quotes. It's the content that you want to display on the webpage. 
 
+We can also use `print` instead of `echo`, but `echo` is more popular.
+<a name="variables"></a>
+### Variables
+To define a variable in PHP we use the dollar symbol `$`, for example this is a valid variable name: `$name`, now instead of just printing Hello, World in the browser, let's print `Hello wamel` using our new `$name` variable!
+```php
+<?php
+$name = 'wamel';
+echo 'Hello' . $name;
+?>
+```
+As you have already noticed, we have to put any PHP code between the two tags `<?php & ?>` and must end every command with a semicolumn `;` <br />
 
+Let's understand what we wrote: <br />
+```php
+$name = 'wamel';
+```
+This PHP code put the string _wamel_ inside the variable `$name`, a string in PHP is a set of characters between single or double quotes. for example: "Hello" is a string, as well as 'World'. <br />
