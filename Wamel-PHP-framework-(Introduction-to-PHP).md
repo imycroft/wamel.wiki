@@ -63,3 +63,7 @@ php -S localhost:8000
 ```
 This will run a web server on the port 8000. Visit this link using your favorite web browser. <br />
 And voila! this is your first _Hello, World_ using PHP. 
+Let's understand what we wrote: <br />
+> **echo**: is a statement that allows you to display text or variables on the browser. <br />
+> **'hello, world'**: This is a text string enclosed in single quotes. It's the content that you want to display on the webpage. 
+
