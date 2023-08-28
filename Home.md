@@ -48,3 +48,17 @@ code
 ```
 <a name="hello_world"></a>
 ### Hello, World!
+Inside vscode, click the New File icon in the right panel, this will ask for a name, type index.php then hit enter. This will create a file by the name _index.php_ in the root of wamel directory.
+Great! let's write our first PHP code. Click on the index.php (the file already created) and type:
+```php
+<?php
+echo 'Hello, World!';
+?>
+```
+Dont forget to save. <br />
+Now, to run this code we need a web server, fortunately, PHP comes with its built-in server! <br />
+To run the PHP web server, all we need to do is type:
+```shell
+php -S localhost:8000
+```
+This will run a web server on the port 8000. Visit this link using your favorite web browser.
