@@ -52,7 +52,7 @@ Let's display a message depending on what is inside this variable, to do this le
 $uri = $_SERVER['REQUEST_URI']
 // YES This is how we access the value of REQUEST_URI
 ```
-Now let's display the message _You are visiting the home page_ if the user visit `/` and _This is about page_ if the user visit `/about`, and if the user visit any other url we display a _Page not found!_ message.
+Now let's display the message _You are visiting the home page_ if the user visits `/` and _This is about page_ if the user visits `/about`, and if the user visits any other url we display a _Page not found!_ message.
 ```php
 $uri = $_SERVER['REQUEST_URI']
 if ($uri == '/') {
@@ -63,3 +63,47 @@ if ($uri == '/') {
     echo 'Page not found!';
 }
 ```
+Save and visit `http://localhost:8000`, you should see a page with a _You are visiting the home page_ message! 
+
+Visit the about page at the url `http://localhost:8000/about` You should get a _This is about page_!
+
+Now try to visit any other url, you will get a Page not Found!
+
+Congratulations! You have successfully created your first router! 
+
+### Using pages
+Instead of just echoing string to the user, let's create real pages and provide them to the user! 
+
+Go to vscode and create three pages:
+* home.php
+* about.php
+* 404.php
+To keep a clean structure, let's put these three files inside a directory.
+
+Create a new directory by the name `views` and put the 3 files inside. 
+
+By now, your vscode should look like this: 
+
+![image](https://github.com/imycroft/wamel/assets/7629681/d44d1264-b0f4-40d1-b999-77d44f939006)
+
+Ok, let's put some html inside our views!
+
+Open the `home.php` file, type ! and vscode will pop an emmet abbreviation for `DOCTYPE html`, hit enter and vscode will insert all the necessary code for a simple html page.
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+</head>
+<body>
+    <h1> This is home page </h1>
+</body>
+</html>
+```
+Edit your home page to look like the code above, or just copy past it, it is simple html.
+
+Do the same for the two other files, just change the title and the h1 value to the correspondent values.
+
+
