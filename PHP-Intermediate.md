@@ -1,8 +1,13 @@
 # PHP Intermediate level
 - [Functions](#functions)
+   - [Defining a function](#defining-a-function)
+   - [Calling a function](#calling-a-function)
+   - [Function with Default Parameters](#function-with-default-parameters)
 - [Lambda functions](#lambda_functions)
-
-
+   - [Defining Lambda Functions](#defining-lambda-functions)
+   - [Using Lambda Functions](#using-lambda-functions)
+   - [Multi-line Lambda Functions](#multi-line-lambda-functions)
+***
 <a name="functions"></a>
 ## Functions
 A function is a reusable block of code that performs a specific task. Functions help you organize your code, make it more modular, and avoid repetition.
