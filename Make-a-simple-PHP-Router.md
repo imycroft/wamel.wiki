@@ -159,7 +159,6 @@ require 'functions.php';
 
 $uri = $_SERVER['REQUEST_URI'];
 
-dd($uri);
 if ($uri == '/') {
     require 'views/home.php';
 } elseif ($uri == '/about') {
@@ -168,4 +167,39 @@ if ($uri == '/') {
     require 'views/404.php';
 }
 ```
-Your index.php should now look like the code above.
+Your `index.php` should now look like the code above.
+
+Now instead of hardcoding the URIs and the pages in `if else` statements, let's use what we have learn before: Arrays!
+
+Let's put the URIs and pages in an [associative array](https://github.com/imycroft/wamel/wiki/PHP-beginners#associative-arrays) like so:
+```php
+$routes = [
+    '/' => 'views/home.php',
+    '/about' => 'views/about.php',
+];
+```
+Now all we need to do is check if the requested URI corresponds to any of our keys then require the key's value! if not, require the 404.php page!
+
+To check if a key exists in an array, we use the built-in PHP function `array_key_exists()`
+
+So our index.php will look like so:
+> index.php
+```php
+require 'functions.php';
+
+$uri = $_SERVER['REQUEST_URI'];
+
+$routes = [
+    '/' => 'views/home.php',
+    '/about' => 'views/about.php',
+];
+
+if (array_key_exists($uri, $routes)) {
+    require $routes[$uri];
+} else {
+    require 'views/404.php';
+}
+```
+Save and test! 
+
+This is a much cleaner router! 
