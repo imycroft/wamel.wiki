@@ -1,4 +1,4 @@
-# Wamel PHP framework <br />(Skip this page if you are familiar with PHP)
+# Introduction to PHP <br />(Skip this page if you are familiar with PHP)
 
 - [Introduction](#introduction)
 - [Tools for the journey](#tools)
