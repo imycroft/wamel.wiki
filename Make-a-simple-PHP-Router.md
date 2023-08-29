@@ -139,9 +139,9 @@ var_dump($_SERVER);
 echo '</pre>';
 die();
 ```
-We are going to use it a lot! So why not put it in a separate function? Let's call it dd() (for dump and die, in the end this is what it does 😝).
+We are going to use it a lot! So why not put it in a separate function? Let's call it `dd()` (for dump and die, in the end this is what it does 😝).
 
-So let's create a new file and give it a name `functions.php`, we will put useful functions in it later, but for now we will just put the dd() function inside:
+So let's create a new file and give it a name `functions.php`, we will put useful functions in it later, but for now we will just put the `dd()` function inside:
 > functions.php
 ```php
 function dd()
@@ -203,3 +203,7 @@ if (array_key_exists($uri, $routes)) {
 Save and test! 
 
 This is a much cleaner router! 
+
+Just for the sake of the tutorial, we are routing the URI directly to the views, of course in an MVC architecture this is forbidden! 
+
+In the next chapter we will create the **controllers** and see how to use them!
