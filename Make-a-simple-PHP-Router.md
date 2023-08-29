@@ -104,6 +104,68 @@ Open the `home.php` file, type ! and vscode will pop an emmet abbreviation for `
 ```
 Edit your home page to look like the code above, or just copy past it, it is simple html.
 
-Do the same for the two other files, just change the title and the h1 value to the correspondent values.
+Do the same for the two other files, just change the `title` and the `h1` value to the correspondent values.
 
+Of course you can put whatever you want inside this files!
 
+Now let's show these pages to the user! we will provide these pages as follow:
+* / => home.php
+* /about => about.php
+* any => 404.php
+
+Open `index.php`, delete the echo statements, we will replace them by the actual pages!
+```php
+$uri = $_SERVER['REQUEST_URI'];
+
+if ($uri == '/') {
+    require 'views/home.php';
+} elseif ($uri == '/about') {
+    require 'views/about.php';
+} else {    
+    require 'views/404.php';
+}
+```
+> The _require_ keywork just includes the page next to it
+
+Now try to visit any url, you should see the expected page!
+
+## Make a cleaner code
+Let's make our code cleaner. 
+
+Do you remember the code that we used to dump the value of the $_SERVER global variable? Yes this one:
+```php
+echo '<pre>';
+var_dump($_SERVER);
+echo '</pre>';
+die();
+```
+We are going to use it a lot! So why not put it in a separate function? Let's call it dd() (for dump and die, in the end this is what it does 😝).
+
+So let's create a new file and give it a name `functions.php`, we will put useful functions in it later, but for now we will just put the dd() function inside:
+> functions.php
+```php
+function dd()
+{
+    echo '<pre>';
+    var_dump($_SERVER);
+    echo '</pre>';
+    die();
+}
+```
+Let's include this file in our` index.php` so we can use the dd() function.
+> index.php
+```php
+require 'functions.php';
+
+$uri = $_SERVER['REQUEST_URI'];
+
+dd($uri);
+if ($uri == '/') {
+    require 'views/home.php';
+} elseif ($uri == '/about') {
+    require 'views/about.php';
+} else {
+    require 'views/404.php';
+}
+```
+Your index.php should now look like the code above.
