@@ -235,3 +235,22 @@ Do the same thing for AboutController.php
 require 'views/about.php';
 ```
 Try to visit the two links to make sure everything works fine.
+
+### Adding a simple navbar
+To make easy for us to visit the links, let's create a simple navbar for our views. For that, create a new folder inside _views_ and name it _components_ 
+inside _components_ create a file and name it _navbar.php_ and put this code inside: 
+```html
+<div style="display: flex; padding: 10px;">
+        <a href="/">Home</a>
+        <span style="width: 10px;"></span>
+        <a href="/about">About</a>
+</div>
+```
+It is a simple html code that creates two links, so we can easily browse our website. Save the file, and go to the views folder, open _home.php_ and make sure your body tag looks like this:
+```html
+<body>
+    <?php require 'components/navbar.php'; ?>
+    <h1> This is home page </h1>
+</body>
+```
+Do the same thing for _about.php_
