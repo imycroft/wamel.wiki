@@ -230,6 +230,7 @@ $routes = [
 ];
 ```
 Do the same thing for AboutController.php
+```php
 <?php
 require 'views/about.php';
 ```
