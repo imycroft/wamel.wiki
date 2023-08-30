@@ -254,3 +254,31 @@ It is a simple html code that creates two links, so we can easily browse our web
 </body>
 ```
 Do the same thing for _about.php_
+
+If you did everything right, you should have ended up with something like this:
+
+![image](https://github.com/imycroft/wamel/assets/7629681/3b0e5d09-92c0-4306-a66b-d8b88288ad81)
+
+## Passing data to the view
+Until now we were just showing static content to the user, it is time to pass some data from our controller to the views! <br />
+So let's open our HomeController.php and add a variable named $user:
+```php
+$user = 'walid';
+require 'views/home.php';
+```
+You can put whatever you want inside. To access this variable from the view, we just have to _echo_ it:
+```php
+Hello <?php echo $user; ?>
+```
+In PHP, if we just want to echo a variable, we can use a shorter syntax like that:
+```php
+<?= $user ?>
+```
+Your _home.php_ now should be similar to this:
+```php
+<body>
+    <?php require 'components/navbar.php'; ?>
+    <h1> This is home page </h1>
+    <h2> Hello <?= $user ?></h2>
+</body>
+```
