@@ -208,3 +208,24 @@ This is a much cleaner router!
 Just for the sake of the tutorial, we are routing the URI directly to the views, of course in an MVC architecture this is forbidden! 
 
 In the next chapter we will create the **controllers** and see how to use them!
+
+## Let's add Controllers!
+Now that our router is working fine, it is time introduce the concept of controllers. Think of Controllers as a way to link between the views and the database, with an additional layer of security.
+As I said before, in an MVC architecture, it is prohibited to directly access the views, so let's add a controller to our project. In order to do that, we are going to create a folder named controllers and put our controllers inside.
+
+![image](https://github.com/imycroft/wamel/assets/7629681/1c82b20e-4654-4bc4-832b-e58ce4a4c4d8)
+
+Don't give attention to _.gitignore_ and _README.md_ files, you do not need them for the moment, beside of that your project structure should look exactly like the picture above.
+
+Open the _HomeController.php_, and add a line of code that requires a specific view file, in our case let's require _home.php_
+```php
+require 'views/home.php';
+}
+```
+Now, let's go to our _index.php_ and have our router call this Controller when the user visit the `/` URL:
+```php
+$routes = [
+    '/' => 'controllers/HomeController.php',
+    '/about' => 'controllers/AboutController.php',
+];
+```
