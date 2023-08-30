@@ -282,3 +282,9 @@ Your _home.php_ now should be similar to this:
     <h2> Hello <?= $user ?></h2>
 </body>
 ```
+
+Now, upon visiting localhost:8000 you should have something similar to this:
+
+![image](https://github.com/imycroft/wamel/assets/7629681/61c5c03a-331a-4fee-b853-0fe9ab032f4f)
+
+The simple Router course is finished, you can download the entire code from the gitHub repo under the [simple_php_router](https://github.com/imycroft/wamel/tree/simple_php_router) branch.
